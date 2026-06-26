@@ -20,3 +20,4 @@ Thumbs.db
 data/*
 !data/evaluation_results.csv
 !data/evaluation_results.xlsx
+~$*.docx
